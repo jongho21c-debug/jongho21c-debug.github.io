@@ -3,51 +3,222 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>jongho21c-debug</title>
-  <meta name="description" content="반응형 개인 프로페셔널 웹사이트">
+  <meta name="description" content="김종호의 반응형 프로페셔널 포트폴리오와 지렁이 게임">
+  <title>김종호 | Professional Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home">jongho21c-debug</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#games">Games</a>
-    </nav>
-  </header>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="홈으로 이동">KJH</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+        <a href="#games">Games</a>
+      </nav>
+    </header>
 
-  <main>
-    <section id="home" class="hero panel">
-      <p class="eyebrow">Professional profile</p>
-      <h1>반응형 프로페셔널 웹사이트의 기본 구조를 준비합니다.</h1>
-      <p class="lede">Instagram 느낌의 카드형 레이아웃을 바탕으로, 이후 콘텐츠와 Games 영역을 확장할 수 있는 안전한 출발점을 만듭니다.</p>
-    </section>
+    <main>
+      <section id="home" class="hero section-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional Portfolio</p>
+          <h1>김종호의 정적 프로페셔널 웹사이트와 지렁이 게임</h1>
+          <p class="lede">
+            인스타그램 느낌의 어두운 카드형 구조를 바탕으로, 반응형 내비게이션과 게임 섹션을 함께 담았습니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#games">Play Games</a>
+          </div>
+          <div class="hero-stats" aria-label="핵심 정보">
+            <div>
+              <strong>김종호</strong>
+              <span>[사람 확인 필요]</span>
+            </div>
+            <div>
+              <strong>삼성전자 MX 사업부</strong>
+              <span>S/W 개발자</span>
+            </div>
+            <div>
+              <strong>Focus</strong>
+              <span>UI, Frontend, Game Loop</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar-frame" aria-hidden="true">
+            <div class="avatar-glow"></div>
+            <div class="avatar-placeholder">KJH</div>
+          </div>
+          <div class="profile-lines">
+            <p><span>Role</span> 삼성전자 MX 사업부 S/W 개발자</p>
+            <p><span>Design</span> 어두운 카드형, 인스타그램 느낌</p>
+            <p><span>Status</span> [사람 확인 필요] 프로필 추가 자료 대기</p>
+          </div>
+        </div>
+      </section>
 
-    <section id="about" class="panel card-grid">
-      <article class="card">
-        <h2>About</h2>
-        <p>[사람 확인 필요] 프로필 정보는 다음 루프에서 확정합니다.</p>
-      </article>
-      <article class="card">
-        <h2>Work</h2>
-        <p>[사람 확인 필요] 경력과 프로젝트는 추후 연결합니다.</p>
-      </article>
-    </section>
+      <section id="about" class="section-card">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>업무 맥락과 작업 방식</h2>
+        </div>
+        <div class="info-grid">
+          <article class="mini-card">
+            <h3>Profile</h3>
+            <p>김종호, 삼성전자 MX 사업부, S/W 개발자라는 사용자 제공 정보를 우선 반영했습니다.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Work Style</h3>
+            <p>작은 루프로 검증하고, 반응형과 입력 흐름을 분리해 다룹니다.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Visual Direction</h3>
+            <p>어두운 카드형 레이아웃과 강한 대비, 부드러운 그라데이션을 사용합니다.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Open Item</h3>
+            <p>[사람 확인 필요] 실제 소개 문구와 세부 경력은 추후 보완합니다.</p>
+          </article>
+        </div>
+      </section>
 
-    <section id="games" class="panel games-shell">
-      <div class="section-head">
-        <p class="eyebrow">Games</p>
-        <h2>지렁이 게임 준비 영역</h2>
-      </div>
-      <div class="game-card">
-        <p>이 영역에 키보드와 모바일 터치로 조작하는 지렁이 게임을 연결합니다.</p>
-        <button class="primary-button" type="button" disabled>Game Coming Soon</button>
-      </div>
-    </section>
-  </main>
+      <section id="projects" class="section-card">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>확인 가능한 작업과 준비 중인 항목</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="content-card">
+            <span class="card-tag">Active</span>
+            <h3>Responsive Portfolio</h3>
+            <p>정적 HTML, CSS, JavaScript로 구성된 반응형 개인 사이트입니다.</p>
+          </article>
+          <article class="content-card">
+            <span class="card-tag">Game</span>
+            <h3>Snake Game</h3>
+            <p>키보드와 모바일 버튼으로 조작하는 지렁이 게임을 포함합니다.</p>
+          </article>
+          <article class="content-card">
+            <span class="card-tag">Pending</span>
+            <h3>[사람 확인 필요] 추가 프로젝트</h3>
+            <p>프로필 참고 자료가 없어 구체 프로젝트 목록은 확인 후 반영합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section-card">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>업무 경험</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-marker"></span>
+            <div>
+              <h3>삼성전자 MX 사업부</h3>
+              <p>S/W 개발자 역할을 사용자 제공 정보로 반영했습니다.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-marker"></span>
+            <div>
+              <h3>[사람 확인 필요] 세부 이력</h3>
+              <p>연도, 프로젝트, 담당 범위는 추가 확인 후 업데이트합니다.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section-card">
+        <div class="section-heading">
+          <p class="eyebrow">Research</p>
+          <h2>탐구 영역</h2>
+        </div>
+        <div class="research-strip">
+          <article class="research-card">
+            <h3>Responsive UI</h3>
+            <p>375px, 768px, 1440px 구간에서 안정적인 카드형 레이아웃을 유지합니다.</p>
+          </article>
+          <article class="research-card">
+            <h3>Game Loop</h3>
+            <p>중복 타이머를 막고, 입력과 충돌을 분리한 단순한 게임 루프를 사용합니다.</p>
+          </article>
+          <article class="research-card">
+            <h3>[사람 확인 필요]</h3>
+            <p>연구 키워드와 추가 관심 분야는 사용자 확인 후 보강합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section-card">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>연락</h2>
+        </div>
+        <div class="contact-grid">
+          <article class="mini-card">
+            <h3>GitHub</h3>
+            <p><a href="https://github.com/jongho21c-debug/jongho21c-debug.github.io" target="_blank" rel="noreferrer">jongho21c-debug/jongho21c-debug.github.io</a></p>
+          </article>
+          <article class="mini-card">
+            <h3>Email</h3>
+            <p>[사람 확인 필요] 연락 이메일은 추가 확인 후 반영합니다.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Location</h3>
+            <p>[사람 확인 필요] 위치 정보는 공개 범위를 확인합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="games" class="section-card games-section">
+        <div class="section-heading">
+          <p class="eyebrow">Games</p>
+          <h2>Snake Game</h2>
+          <p class="section-note">시작, 이동, 음식, 성장, 점수, 충돌, 게임 오버, 일시정지, 재시작, 최고 점수를 지원합니다.</p>
+        </div>
+
+        <div class="game-layout">
+          <div class="game-panel">
+            <div class="game-toolbar" aria-label="게임 상태">
+              <div><span>Score</span><strong id="score">0</strong></div>
+              <div><span>Best</span><strong id="best-score">0</strong></div>
+              <div><span>Status</span><strong id="game-status" aria-live="polite">Ready</strong></div>
+              <div><span>Enemy</span><strong>5s spawn</strong></div>
+            </div>
+
+            <div id="game-board" class="game-board" role="grid" aria-label="지렁이 게임 보드"></div>
+
+            <div class="game-controls">
+              <button class="button button-primary" id="start-btn" type="button">Start</button>
+              <button class="button button-secondary" id="pause-btn" type="button">Pause</button>
+              <button class="button button-secondary" id="restart-btn" type="button">Restart</button>
+            </div>
+
+            <p class="game-help">
+              방향키 또는 WASD로 조작하고, 모바일에서는 아래 버튼을 사용합니다. 반대 방향 입력은 무시됩니다.
+            </p>
+          </div>
+
+          <div class="touch-pad" aria-label="모바일 조작 버튼">
+            <button class="pad-btn" data-direction="up" type="button">▲</button>
+            <div class="pad-row">
+              <button class="pad-btn" data-direction="left" type="button">◀</button>
+              <button class="pad-btn" data-action="pause" type="button">Pause</button>
+              <button class="pad-btn" data-direction="right" type="button">▶</button>
+            </div>
+            <button class="pad-btn" data-direction="down" type="button">▼</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
